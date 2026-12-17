@@ -15,9 +15,9 @@ export default function HeroSection() {
             <span className="text-gradient">Digital Experiences</span>
           </h1>
           <p className="hero--section-description fade-in-up delay-3">
-            Full Stack Engineer at Advantage Group Australia, building DelivereX with Next.js,
-            TypeScript and Spring Boot microservices. I also work on cloud &amp; DevOps (AWS, Terraform,
-            CI/CD) and AI/ML.
+            I engineer high-performance web applications with a focus on scalability, interactive design,
+            and seamless user experiences. I specialize in modern React ecosystems, robust backend
+            architectures and cloud solutions.
           </p>
           <div className="hero--btn-container fade-in-up delay-4">
             <Link to="Contact" smooth={true} offset={-70} duration={500} href="#Contact" className="btn btn-primary">
