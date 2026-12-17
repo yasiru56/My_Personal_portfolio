@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1e48"/>
+      <stop offset="1" stop-color="#050a18"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.58" cy="0.42" r="0.5">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#60a5fa"/>
+    </marker>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#glow)"/>
+
+  <text x="50" y="50" font-size="13" font-weight="600" letter-spacing="2.5" fill="#60a5fa">EXPLAINABLE NLP · BURNOUT DETECTION</text>
+
+  <!-- Student text, with the key phrases highlighted (XAI) -->
+  <rect x="50" y="80" width="300" height="250" rx="18" fill="#0f1f45" stroke="#3b82f6" stroke-opacity="0.6" stroke-width="1.5"/>
+  <text x="74" y="116" font-size="13" font-weight="600" letter-spacing="1.5" fill="#8fa5c9">STUDENT TEXT</text>
+  <rect x="86" y="137" width="104" height="28" rx="6" fill="#38bdf8" fill-opacity="0.35"/>
+  <rect x="168" y="209" width="84" height="28" rx="6" fill="#38bdf8" fill-opacity="0.35"/>
+  <g font-size="19" fill="#f0f6ff">
+    <text x="74" y="158">I</text>
+    <text x="92" y="158" font-weight="700" fill="#ffffff">can't sleep</text>
+    <text x="198" y="158">before</text>
+    <text x="74" y="194">exams and I feel</text>
+    <text x="74" y="230">completely</text>
+    <text x="174" y="230" font-weight="700" fill="#ffffff">drained.</text>
+  </g>
+  <text x="74" y="300" font-size="13" fill="#38bdf8">Key phrases highlighted (XAI)</text>
+
+  <!-- Model -->
+  <g fill="none" stroke="#60a5fa" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M350 205H384"/>
+    <path d="M556 205H580"/>
+  </g>
+  <rect x="388" y="160" width="166" height="90" rx="16" fill="#1d4ed8" fill-opacity="0.45" stroke="#7cc0ff" stroke-width="2"/>
+  <text x="471" y="200" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">BERT · RoBERTa</text>
+  <text x="471" y="224" text-anchor="middle" font-size="13" fill="#c7e0ff">fine-tuned · PyTorch</text>
+
+  <!-- Prediction across 7 categories -->
+  <rect x="584" y="80" width="170" height="250" rx="18" fill="#0f1f45" stroke="#3b82f6" stroke-opacity="0.6" stroke-width="1.5"/>
+  <text x="604" y="116" font-size="13" font-weight="600" letter-spacing="1.5" fill="#8fa5c9">PREDICTION</text>
+  <g>
+    <rect x="604" y="136" width="128" height="14" rx="7" fill="#38bdf8"/>
+    <rect x="604" y="160" width="86" height="14" rx="7" fill="#3b82f6" fill-opacity="0.6"/>
+    <rect x="604" y="184" width="66" height="14" rx="7" fill="#3b82f6" fill-opacity="0.5"/>
+    <rect x="604" y="208" width="52" height="14" rx="7" fill="#3b82f6" fill-opacity="0.45"/>
+    <rect x="604" y="232" width="40" height="14" rx="7" fill="#3b82f6" fill-opacity="0.4"/>
+    <rect x="604" y="256" width="30" height="14" rx="7" fill="#3b82f6" fill-opacity="0.35"/>
+    <rect x="604" y="280" width="20" height="14" rx="7" fill="#3b82f6" fill-opacity="0.3"/>
+  </g>
+  <text x="604" y="316" font-size="13" fill="#38bdf8">7 categories</text>
+
+  <!-- Facts -->
+  <g stroke="#3b82f6" stroke-opacity="0.5" stroke-width="1.5" fill="#0b1630">
+    <rect x="50" y="366" width="220" height="56" rx="28"/>
+    <rect x="290" y="366" width="220" height="56" rx="28"/>
+    <rect x="530" y="366" width="224" height="56" rx="28"/>
+  </g>
+  <g text-anchor="middle" font-size="16" font-weight="600" fill="#f0f6ff">
+    <text x="160" y="400">51,000+ text samples</text>
+    <text x="400" y="400">RoBERTa · 81.72%</text>
+    <text x="642" y="400">FastAPI + Next.js</text>
+  </g>
+  <text x="50" y="462" font-size="13" fill="#8fa5c9">Co-author · IEEE ICMLANT 2026</text>
+</svg>

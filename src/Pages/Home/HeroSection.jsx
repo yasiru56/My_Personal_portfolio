@@ -1,3 +1,4 @@
+import { Link } from "react-scroll";
 import data from "../../data/index.json";
 
 export default function HeroSection() {
@@ -14,13 +15,17 @@ export default function HeroSection() {
             <span className="text-gradient">Digital Experiences</span>
           </h1>
           <p className="hero--section-description fade-in-up delay-3">
-            I engineer high-performance web applications with a focus on scalability,
-            interactive design, and seamless user experiences. Specializing in modern React ecosystems
-            and rugged backend architectures or cloud solutions.
+            Full Stack Engineer at Advantage Group Australia, building DelivereX with Next.js,
+            TypeScript and Spring Boot microservices. I also work on cloud &amp; DevOps (AWS, Terraform,
+            CI/CD) and AI/ML.
           </p>
           <div className="hero--btn-container fade-in-up delay-4">
-            <button className="btn btn-primary">Start a Project</button>
-            <button className="btn btn-github">View Work</button>
+            <Link to="Contact" smooth={true} offset={-70} duration={500} href="#Contact" className="btn btn-primary">
+              Get in Touch
+            </Link>
+            <Link to="MyPortfolio" smooth={true} offset={-70} duration={500} href="#MyPortfolio" className="btn btn-github">
+              View Work
+            </Link>
             {/* Hidden until a CV link is set in data/index.json */}
             {cvUrl && (
               <a href={cvUrl} className="btn btn-github" target="_blank" rel="noopener noreferrer" download>
@@ -56,7 +61,7 @@ export default function HeroSection() {
           <span className="badge-dot react-dot"></span> React
         </div>
         <div className="tech-badge badge-node float-medium">
-          <span className="badge-dot node-dot"></span> Node.js
+          <span className="badge-dot node-dot"></span> Spring Boot
         </div>
         <div className="tech-badge badge-ai float-fast">
           <span className="badge-dot ai-dot"></span> AI & Cloud

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1e48"/>
+      <stop offset="1" stop-color="#050a18"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.25" r="0.55">
+      <stop offset="0" stop-color="#2563eb" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#60a5fa"/>
+    </marker>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#glow)"/>
+
+  <text x="50" y="50" font-size="13" font-weight="600" letter-spacing="2.5" fill="#60a5fa">PORTFOLIO ON AWS · TERRAFORM · CI/CD</text>
+
+  <g fill="none" stroke="#60a5fa" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M210 116H296"/>
+    <path d="M500 116H586"/>
+    <path d="M210 256H296"/>
+    <path d="M400 220V156"/>
+    <path d="M500 256H670V156"/>
+    <path d="M130 292V356"/>
+    <path d="M210 396H586" stroke-dasharray="6 6"/>
+  </g>
+
+  <g font-size="12" fill="#8fa5c9">
+    <text x="253" y="106" text-anchor="middle">HTTPS</text>
+    <text x="543" y="106" text-anchor="middle">OAC</text>
+    <text x="253" y="246" text-anchor="middle">push</text>
+    <text x="410" y="192">invalidate</text>
+    <text x="585" y="246" text-anchor="middle">s3 sync</text>
+    <text x="140" y="330">terraform apply</text>
+    <text x="398" y="386" text-anchor="middle">state + lock</text>
+  </g>
+
+  <g stroke="#3b82f6" stroke-opacity="0.65" stroke-width="1.5" fill="#0f1f45">
+    <rect x="50" y="80" width="160" height="72" rx="14"/>
+    <rect x="590" y="80" width="160" height="72" rx="14"/>
+    <rect x="50" y="220" width="160" height="72" rx="14"/>
+    <rect x="300" y="220" width="200" height="72" rx="14"/>
+    <rect x="50" y="360" width="160" height="72" rx="14"/>
+    <rect x="590" y="360" width="160" height="72" rx="14"/>
+  </g>
+  <rect x="300" y="80" width="200" height="72" rx="14" fill="#1d4ed8" fill-opacity="0.45" stroke="#7cc0ff" stroke-width="2"/>
+
+  <g text-anchor="middle">
+    <text x="130" y="111" font-size="19" font-weight="700" fill="#f0f6ff">Visitor</text>
+    <text x="130" y="133" font-size="13" fill="#8fa5c9">any browser</text>
+    <text x="400" y="111" font-size="19" font-weight="700" fill="#ffffff">CloudFront</text>
+    <text x="400" y="133" font-size="13" fill="#c7e0ff">CDN · HTTPS · cache</text>
+    <text x="670" y="111" font-size="19" font-weight="700" fill="#f0f6ff">S3 bucket</text>
+    <text x="670" y="133" font-size="13" fill="#8fa5c9">private website files</text>
+    <text x="130" y="251" font-size="19" font-weight="700" fill="#f0f6ff">Developer</text>
+    <text x="130" y="273" font-size="13" fill="#8fa5c9">push to main</text>
+    <text x="400" y="251" font-size="19" font-weight="700" fill="#f0f6ff">GitHub Actions</text>
+    <text x="400" y="273" font-size="13" fill="#8fa5c9">build, then deploy</text>
+    <text x="130" y="391" font-size="19" font-weight="700" fill="#f0f6ff">Terraform</text>
+    <text x="130" y="413" font-size="13" fill="#8fa5c9">infra as code</text>
+    <text x="670" y="391" font-size="19" font-weight="700" fill="#f0f6ff">S3 state</text>
+    <text x="670" y="413" font-size="13" fill="#8fa5c9">encrypted + locked</text>
+  </g>
+</svg>

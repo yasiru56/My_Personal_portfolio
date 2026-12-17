@@ -13,47 +13,53 @@
       "cover": "/docs/covers/portfolio-on-aws-study-guide.jpg",
       "pages": 31,
       "date": "Dec 2026",
-      "tags": ["AWS S3", "CloudFront", "Terraform", "GitHub Actions", "IAM"]
+      "tags": [
+        "AWS S3",
+        "CloudFront",
+        "Terraform",
+        "GitHub Actions",
+        "IAM"
+      ]
     }
   ],
   "skills": [
     {
       "id": "1",
-      "src": "./img/product-chain-1.png",
+      "src": "./img/skills/frontend.svg",
       "title": "Frontend Development",
-      "description": "Building responsive, high-performance user interfaces using React.js, Next.js, and Tailwind CSS. Focused on smooth animations and accessibility."
+      "description": "Role-based dashboards and web apps with React, Next.js and TypeScript. App state with Redux Toolkit, and English, Arabic and Chinese support with next-intl. Also React Native."
     },
     {
       "id": "2",
-      "src": "./img/tag-1.png",
+      "src": "./img/skills/backend.svg",
       "title": "Backend Engineering",
-      "description": "Designing scalable APIs and microservices with Node.js, Express, and PostgreSQL. implementing secure authentication and real-time features."
+      "description": "REST APIs and microservices with Spring Boot, Node.js and FastAPI. Secure sign-in and role-based access with Keycloak (OAuth2, JWT). MySQL, PostgreSQL and MongoDB."
     },
     {
       "id": "3",
-      "src": "./img/feather-pen-2.png",
-      "title": "UI & UX Design",
-      "description": "Creating intuitive, user-centric designs with Figma. blending aesthetics with functionality to deliver premium digital experiences."
+      "src": "./img/skills/cloud.svg",
+      "title": "Cloud & DevOps",
+      "description": "AWS (S3, CloudFront, IAM, EC2, Lambda), Terraform, GitHub Actions CI/CD and Docker. Logging and monitoring with the ELK Stack, Elastic APM and OpenTelemetry."
     },
     {
       "id": "4",
-      "src": "./img/feather-pen-1.png",
-      "title": "Cloud & DevOps",
-      "description": "Deploying and managing applications on AWS and Vercel. setting up CI/CD pipelines and ensuring high availability and security."
+      "src": "./img/skills/ai.svg",
+      "title": "AI & Machine Learning",
+      "description": "NLP with PyTorch and Hugging Face Transformers: fine-tuned BERT and RoBERTa, with explainable AI (XAI). Co-author of a paper accepted at IEEE ICMLANT 2026."
     }
   ],
   "portfolio": [
     {
       "id": "deliverex-web",
       "src": "./img/projects/deliverex-web.jpg",
-      "title": "DelivereX Web App",
-      "description": "Customer web app for DelivereX, a delivery platform for ordering food, groceries and more from local stores. Includes secure sign-in, multiple languages and light/dark mode.",
+      "title": "DelivereX Web Platform",
+      "description": "Role-based dashboards for 8 user types on DelivereX, a food delivery platform: branch, manager, employee, menu, product, inventory and price management. Secured with Keycloak and role-based access, in English, Arabic and Chinese.",
       "techStack": [
         "Next.js",
         "TypeScript",
-        "Tailwind CSS",
-        "NextAuth",
-        "Redux Toolkit"
+        "Redux Toolkit",
+        "Keycloak",
+        "next-intl"
       ],
       "liveLink": "https://deliverex.com.au"
     },
@@ -61,11 +67,12 @@
       "id": "deliverex-elk",
       "src": "./img/projects/deliverex-elk.jpg",
       "title": "DelivereX Logging & Monitoring",
-      "description": "Centralized logging and observability platform for the DelivereX microservices. Filebeat ships logs over TLS through Logstash into Elasticsearch, with OpenTelemetry traces in Kibana APM.",
+      "description": "Centralized logging and monitoring for the DelivereX microservices. Filebeat, Logstash, Elasticsearch and Kibana run on a dedicated server with Docker Compose and secured connections, with tracing from Elastic APM and OpenTelemetry.",
       "techStack": [
         "Elasticsearch",
         "Logstash",
         "Kibana",
+        "Elastic APM",
         "OpenTelemetry",
         "Docker"
       ],
@@ -73,46 +80,32 @@
       "liveLink": "https://kibana.livelocal.au"
     },
     {
-      "id": "1",
-      "src": "./img/placeholder-image3.png",
-      "title": "E-Commerce Dashboard",
-      "description": "A comprehensive analytics dashboard for online retailers. Features real-time data visualization, inventory management, and sales reporting.",
+      "id": "portfolio-aws",
+      "src": "./img/projects/portfolio-aws.svg",
+      "title": "Portfolio Website on AWS",
+      "description": "This portfolio hosted on AWS: a private S3 bucket behind CloudFront with HTTPS and Origin Access Control. All infrastructure is Terraform code, and GitHub Actions checks every pull request and deploys every push in under 2 minutes.",
       "techStack": [
-        "React",
-        "TypeScript",
-        "Chart.js",
-        "Firebase"
+        "AWS S3",
+        "CloudFront",
+        "Terraform",
+        "GitHub Actions",
+        "IAM"
       ],
-      "githubLink": "https://github.com/yasiru56",
-      "liveLink": "https://github.com/yasiru56"
+      "githubLink": "https://github.com/yasiru56/portfolio-aws-devops",
+      "liveLink": "https://d1s1nxewzrqqa9.cloudfront.net"
     },
     {
-      "id": "2",
-      "src": "./img/placeholder-image4.jpg",
-      "title": "Food Delivery App",
-      "description": "A full-stack food delivery platform with geolocation tracking, payment gateway integration, and a vendor management portal.",
+      "id": "burnout-detection",
+      "src": "./img/projects/burnout-detection.svg",
+      "title": "Emotional Burnout Detection",
+      "description": "Final-year research at SLIIT. My NLP component sorts student text into 7 mental health categories and highlights the key phrases behind each prediction. I benchmarked 8 models on 51,000+ samples; RoBERTa reached 81.72%.",
       "techStack": [
-        "Node.js",
-        "Express",
-        "MongoDB",
-        "Redux"
-      ],
-      "githubLink": "https://github.com/yasiru56/sliit-portfolio-projects",
-      "liveLink": "https://github.com/yasiru56"
-    },
-    {
-      "id": "3",
-      "src": "./img/placeholder-image3.png",
-      "title": "AI Content Generator",
-      "description": "An AI-powered application that generates marketing copy and blog posts. integrated with OpenAI GPT-4 API and custom fine-tuned models.",
-      "techStack": [
-        "Next.js",
-        "OpenAI API",
-        "Tailwind",
-        "Prisma"
-      ],
-      "githubLink": "https://github.com/yasiru56",
-      "liveLink": "https://github.com/yasiru56"
+        "PyTorch",
+        "Hugging Face",
+        "RoBERTa",
+        "FastAPI",
+        "Next.js"
+      ]
     }
   ]
 }

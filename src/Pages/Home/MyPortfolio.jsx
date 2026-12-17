@@ -35,15 +35,17 @@ export default function MyPortfolio() {
           <div key={item.id} className="portfolio--section--card fade-in-up" style={{ animationDelay: `${index * 0.2}s` }}>
             <div className="portfolio--section--img-wrapper">
               <img src={item.src} alt={item.title} />
-              <div className="portfolio--overlay">
-                {item.liveLink && (
-                  <a href={item.liveLink} target="_blank" rel="noopener noreferrer" className="btn-overlay btn-overlay-primary">Live Demo</a>
-                )}
-                {/* Only shown for public repositories */}
-                {item.githubLink && (
-                  <a href={item.githubLink} target="_blank" rel="noopener noreferrer" className="btn-overlay btn-overlay-secondary">GitHub</a>
-                )}
-              </div>
+              {(item.liveLink || item.githubLink) && (
+                <div className="portfolio--overlay">
+                  {item.liveLink && (
+                    <a href={item.liveLink} target="_blank" rel="noopener noreferrer" className="btn-overlay btn-overlay-primary">Live Demo</a>
+                  )}
+                  {/* Only shown for public repositories */}
+                  {item.githubLink && (
+                    <a href={item.githubLink} target="_blank" rel="noopener noreferrer" className="btn-overlay btn-overlay-secondary">GitHub</a>
+                  )}
+                </div>
+              )}
             </div>
 
             <div className="portfolio--section--card--content">
