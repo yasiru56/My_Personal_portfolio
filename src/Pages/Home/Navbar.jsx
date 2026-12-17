@@ -68,6 +68,11 @@ function Navbar() {
             </Link>
           </li>
           <li>
+            <Link onClick={closeMenu} activeClass="active" to="Documents" spy={true} smooth={true} offset={-70} duration={500} className="nav-link">
+              Documents
+            </Link>
+          </li>
+          <li>
             <Link onClick={closeMenu} activeClass="active" to="AboutMe" spy={true} smooth={true} offset={-70} duration={500} className="nav-link">
               About Me
             </Link>

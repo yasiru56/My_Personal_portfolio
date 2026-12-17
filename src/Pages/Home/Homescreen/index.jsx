@@ -5,6 +5,7 @@ import HeroSection from "../HeroSection";
 import MyPortfolio from "../MyPortfolio";
 import MySkills from "../MySkills";
 import ParallaxGallery from "../../ParallaxGallery/ParallaxGallery";
+import DocumentsSection from "../../Documents/DocumentsSection";
 
 export default function Home() {
     return (
@@ -14,6 +15,7 @@ export default function Home() {
             <MySkills />
             <AboutMe />
             <MyPortfolio></MyPortfolio>
+            <DocumentsSection />
             <ContactMe />
             <Footer />
             

@@ -1,7 +1,21 @@
 {
   "cv": {
-    "downloadUrl": ""
+    "downloadUrl": "/docs/Yasiru_Induwara_CV.pdf",
+    "pages": 2
   },
+  "documents": [
+    {
+      "id": "portfolio-on-aws-study-guide",
+      "title": "Project 1 Study Guide: Portfolio on AWS",
+      "project": "Portfolio Website on AWS",
+      "description": "How this portfolio runs on AWS: a private S3 bucket behind CloudFront with Origin Access Control, Terraform with encrypted remote state and locking, and GitHub Actions CI/CD. Covers the architecture, every config file, the problems I fixed and the trade-offs I chose.",
+      "file": "/docs/portfolio-on-aws-study-guide.pdf",
+      "cover": "/docs/covers/portfolio-on-aws-study-guide.jpg",
+      "pages": 31,
+      "date": "Dec 2026",
+      "tags": ["AWS S3", "CloudFront", "Terraform", "GitHub Actions", "IAM"]
+    }
+  ],
   "skills": [
     {
       "id": "1",

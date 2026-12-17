@@ -5,6 +5,7 @@ import Navbar from "./Pages/Home/Navbar";
 import Home from "./Pages/Home/Homescreen";
 import IntroScreen from "./Pages/Intro/IntroScreen";
 import WaveBackground from "./Pages/WaveBackground/WaveBackground";
+import CvButton from "./Pages/Documents/CvButton";
 
 function App() {
   const [showIntro, setShowIntro] = useState(true);
@@ -23,6 +24,7 @@ function App() {
         <Router>
           <div>
             <Navbar />
+            <CvButton />
             <Routes>
               <Route path="/" element={<Home />} />
               <Route path="*" element={<div>404 Not Found</div>} />
